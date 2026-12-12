@@ -4,8 +4,8 @@ An interactive 3-tab R Shiny dashboard that asks whether paychecks kept up
 with prices, how job turnover relates to wage growth, and how Tech and
 Healthcare pay compares across careers and U.S. regions.
 
-**Live app:** [Posit Connect Cloud link]
-**Video walkthrough:** [video link]
+**Live app:** https://01a267d0-1216-e03f-3fa5-d6cd91ba5685.share.connect.posit.cloud 
+**Video walkthrough:** https://drive.google.com/file/d/1ZJ5NfjrM5iKf6sXsK5AIrv1fqenPr1zp/view?usp=drivesdk  
 
 ## Research questions
 1. Did hourly earnings keep pace with inflation from 2015 to 2025, and was the
